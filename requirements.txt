@@ -1,0 +1,20 @@
+# WiFi CSI Human Activity Recognition - Dependencies
+
+# Core scientific computing
+numpy>=1.21.0
+scipy>=1.7.0
+pandas>=1.3.0
+
+# Machine learning
+torch>=1.9.0
+scikit-learn>=0.24.0
+
+# Packet parsing and network
+scapy>=2.4.5
+
+# Visualization (optional, for debugging)
+matplotlib>=3.4.0
+
+# Utilities
+tqdm>=4.60.0
+joblib>=1.0.0
